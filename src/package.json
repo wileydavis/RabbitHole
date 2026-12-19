@@ -1,0 +1,8 @@
+{
+  "name": "rabbit-hole-local",
+  "productName": "Rabbit Hole",
+  "version": "0.5.0",
+  "description": "A local stereo instrument for evolving live and captured audio",
+  "main": "main.cjs",
+  "private": true
+}
